@@ -1,0 +1,54 @@
+.card-review {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    min-height: 160px;
+    padding: 30px 30px 20px;
+    border-radius: 24px;
+    background: linear-gradient(87.12deg, #5839b0 1.65%, #4162b8 100%);
+    color: #ffffff;
+    grid-column: span 2;
+}
+
+.card-review__content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-review__text {
+    margin: 0;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: -0.02em;
+}
+
+.card-review__footer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+    line-height: 18px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.card-review__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: inherit;
+}
+
+.card-review__link svg {
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+}
+
+.card-review__img {
+    width: 100px;
+    height: 100px;
+    margin-left: auto;
+    border-radius: 50%;
+    flex-shrink: 0;
+}

@@ -15,12 +15,15 @@
 .card-tour__content {
   display: flex;
   flex-direction: column;
+  flex-grow: 1;
+  /* контент тянется на всю карточку — футер прижат к низу */
   padding: 18px 30px 30px 30px;
 }
 
 .card-tour__content-top {
   display: flex;
-  gap: 9px;
+  gap: 5px;
+  /* зазор между парой бейджей */
   margin: 0 0 10px;
 }
 
@@ -33,7 +36,13 @@
   font-weight: 700;
 }
 
-.card-tour__label-info  {
+/* Страна в заголовке — обычным начертанием */
+.card-tour__country {
+  font-weight: 400;
+  color: #242424;
+}
+
+.card-tour__label-info {
   border-radius: 60px;
   background-color: #f9efcd;
   display: flex;
@@ -58,7 +67,8 @@
 .card-tour__text {
   font-size: 16px;
   line-height: 20px;
-  margin: 0 0 16px;
+  margin: 0 0 15px;
+  /* отступ до футера в узкой карточке */
 }
 
 .card-tour__content-bottom {
@@ -72,7 +82,8 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  margin: 0 0 30px 0;
+  margin: 0;
+  /* отбивку до кнопок даёт gap футера */
 }
 
 .card-tour__price {
@@ -95,4 +106,32 @@
 .card-tour__btns-wrap {
   display: flex;
   gap: 13px;
+}
+
+/* ------------------------------------
+   Модификаторы
+   ------------------------------------ */
+
+/* Широкая карточка: 2 колонки сетки */
+.card-tour--wide {
+  grid-column: span 2;
+}
+
+/* Широкая карточка: увеличенный отступ от текста до футера */
+.card-tour--wide .card-tour__text {
+  margin-bottom: 90px;
+}
+
+/* Широкая карточка: футер в строку — цены слева, кнопки справа */
+.card-tour--wide .card-tour__content-bottom {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Второй бейдж в паре: без auto-марджина, фиолетовый фон */
+.card-tour__label-info--violet {
+  margin-left: 0;
+  background-color: #f2e5fa;
 }

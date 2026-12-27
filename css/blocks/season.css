@@ -1,0 +1,18 @@
+.season {
+    margin-bottom: 80px;
+}
+
+.season__title {
+    margin: 0 0 30px;
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #242424;
+}
+
+.season__list {
+    display: grid;
+    grid-template-columns: 35fr 35fr 38fr;
+    gap: 20px;
+}

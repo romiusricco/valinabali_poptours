@@ -1,0 +1,6 @@
+.popular-tours__list {
+    display: grid;
+    grid-template-columns: 19fr 16fr 19fr;
+    gap: 20px;
+    margin-bottom: 60px;
+}

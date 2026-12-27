@@ -3,7 +3,7 @@
 @import "global/fonts.css";
 @import "global/reboot.css";
 @import "global/visually-hidden.css";
-
+@import "global/container.css";
 /* Blocks */
 /* ------------------------------------ */
 @import "blocks/header.css";
@@ -12,3 +12,7 @@
 @import "blocks/social.css";
 @import "blocks/breadcrumbs.css";
 @import "blocks/card-tour.css";
+@import "blocks/popular-tours.css";
+@import "blocks/season.css";
+@import "blocks/card-season.css";
+@import "blocks/card-review.css";
